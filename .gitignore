@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Phase 3 explicit hardening (T-3-03b) — ensure these are covered regardless of syntax
+node_modules/
+.next/
+.vercel/
+.env
+.env.local
+.env.*.local
+.DS_Store
